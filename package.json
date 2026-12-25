@@ -15,7 +15,7 @@
     "test": "node --test test/smoke.test.js"
   },
   "dependencies": {
-    "adm-zip": "0.6.1",
+    "adm-zip": "0.4.16",
     "body-parser": "1.20.9",
     "cfenv": "^1.0.4",
     "consolidate": "0.14.5",
@@ -31,20 +31,18 @@
     "hbs": "^4.0.4",
     "humanize-ms": "1.0.1",
     "jquery": "^2.2.4",
-    "lodash": "4.18.0",
-    "marked": "0.3.17",
+    "lodash": "4.18.1",
+    "marked": "0.3.19",
     "method-override": "latest",
-    "moment": "2.29.2",
+    "moment": "2.31.0",
     "mongodb": "^3.5.9",
-    "mongoose": "4.2.4",
+    "mongoose": "4.13.21",
     "morgan": "latest",
-    "ms": "^2.0.0",
+    "ms": "2.0.0",
     "mysql": "^2.18.1",
-    "npmconf": "2.1.3",
     "optional": "^0.1.3",
     "st": "0.3.2",
     "stream-buffers": "^3.0.1",
-    "tap": "^11.1.3",
     "typeorm": "^0.2.24",
     "validator": "^13.5.2"
   },
@@ -55,21 +53,94 @@
   },
   "license": "Apache-2.0",
   "overrides": {
-    "form-data": "2.5.6",
     "ini": "1.3.6",
-    "mpath": "0.8.4",
-    "brace-expansion": "2.1.7",
-    "fresh": "0.5.2",
-    "http-cache-semantics": "4.1.1",
-    "kerberos": "1.0.0",
-    "mime": "1.4.1",
-    "minimatch": "11.0.10",
-    "negotiator": "0.6.1",
+    "brace-expansion": "1.1.21",
+    "http-cache-semantics": "4.3.0",
+    "minimatch": "3.1.4",
     "path-to-regexp": "0.1.13",
-    "cookie": "0.7.0",
-    "mquery": "3.2.3",
     "send": "0.19.0",
     "serve-static": "1.16.0",
-    "xml2js": "0.5.0"
+    "cli-highlight": {
+      "ansi-regex": "5.0.1",
+      "y18n": "4.0.1"
+    },
+    "https-proxy-agent": {
+      "debug": "3.2.7"
+    },
+    "snyk-config": {
+      "debug": "3.2.7",
+      "lodash": "4.18.1"
+    },
+    "snyk-module": {
+      "debug": "3.2.7"
+    },
+    "snyk-mvn-plugin": {
+      "needle": {
+        "debug": "3.2.7"
+      },
+      "lodash": "4.18.1"
+    },
+    "snyk-nuget-plugin": {
+      "debug": "3.2.7",
+      "lodash": "4.18.1"
+    },
+    "snyk-policy": {
+      "debug": "3.2.7",
+      "semver": "6.3.2"
+    },
+    "snyk-resolve": {
+      "debug": "3.2.7"
+    },
+    "snyk-resolve-deps": {
+      "debug": "3.2.7"
+    },
+    "snyk-try-require": {
+      "debug": "3.2.7"
+    },
+    "snyk": {
+      "diff": "4.0.4",
+      "lodash": "4.18.1"
+    },
+    "@snyk/composer-lockfile-parser": {
+      "lodash": "4.18.1"
+    },
+    "@snyk/ruby-semver": {
+      "lodash": "4.18.1"
+    },
+    "dotnet-deps-parser": {
+      "lodash": "4.18.1"
+    },
+    "graphlib": {
+      "lodash": "4.18.1"
+    },
+    "handlebars": {
+      "lodash": "4.18.1"
+    },
+    "inquirer": {
+      "lodash": "4.18.1"
+    },
+    "snyk-nodejs-lockfile-parser": {
+      "lodash": "4.18.1"
+    },
+    "typeorm": {
+      "minimist": "1.2.6",
+      "y18n": "4.0.1"
+    },
+    "@snyk/dep-graph": {
+      "semver": "6.3.2"
+    },
+    "snyk-docker-plugin": {
+      "semver": "6.3.2"
+    },
+    "snyk-sbt-plugin": {
+      "semver": "6.3.2"
+    },
+    "express": {
+      "body-parser": "1.20.9",
+      "qs": "6.16.1"
+    },
+    "st": {
+      "mime": "1.4.1"
+    }
   }
 }
