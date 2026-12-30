@@ -38,7 +38,7 @@
     "mongodb": "^3.5.9",
     "mongoose": "4.13.21",
     "morgan": "latest",
-    "ms": "2.0.0",
+    "ms": "^0.7.1",
     "mysql": "^2.18.1",
     "optional": "^0.1.3",
     "st": "0.3.2",
@@ -58,11 +58,9 @@
     "http-cache-semantics": "4.3.0",
     "minimatch": "3.1.4",
     "path-to-regexp": "0.1.13",
-    "send": "0.19.0",
     "serve-static": "1.16.0",
     "cli-highlight": {
-      "ansi-regex": "5.0.1",
-      "y18n": "4.0.1"
+      "ansi-regex": "5.0.1"
     },
     "https-proxy-agent": {
       "debug": "3.2.7"
@@ -123,8 +121,7 @@
       "lodash": "4.18.1"
     },
     "typeorm": {
-      "minimist": "1.2.6",
-      "y18n": "4.0.1"
+      "minimist": "1.2.6"
     },
     "@snyk/dep-graph": {
       "semver": "6.3.2"
@@ -141,6 +138,17 @@
     },
     "st": {
       "mime": "1.4.1"
+    },
+    "mongoose": {
+      "async": "2.6.4",
+      "bson": "1.1.4"
+    },
+    "ejs": {
+      "jake": {
+        "filelist": {
+          "minimatch": "5.1.9"
+        }
+      }
     }
   }
 }
