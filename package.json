@@ -90,6 +90,9 @@
     "snyk-resolve": {
       "debug": "3.2.7"
     },
+    "snyk-resolve-deps": {
+      "debug": "3.2.7"
+    },
     "snyk-try-require": {
       "debug": "3.2.7"
     },
